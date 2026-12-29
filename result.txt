@@ -1,0 +1,975 @@
+ [274/1221] OK: The Strokes - You Only Live Once
+  [275/1221] OK: Madcon - Beggin (original version)
+  [276/1221] OK: Charlie Brown Jr. - Uma Criança Com Seu Olhar - Versão Acústica
+  [277/1221] OK: Ray Charles - Hit the Road Jack
+  [278/1221] OK: DJ Meme;Jota Quest - Quero Que Vá Tudo Pro Inferno (feat. Jota Quest) - Bonus Track
+  [279/1221] OK: Limp Bizkit - Take A Look Around
+  [280/1221] OK: Sublime - Wrong Way
+  [281/1221] OK: Foo Fighters - Everlong
+  [282/1221] OK: Jota Quest;Natiruts - Reggae Town (feat. Natiruts)
+  [283/1221] OK: Queen - Crazy Little Thing Called Love - Remastered 2011
+  [284/1221] OK: DUX;GIULIA BE - Hold On (feat. Giulia Be)
+  [285/1221] OK: Skank - Andar Com Fé
+  [286/1221] OK: Estelle;Kanye West - American Boy
+  [287/1221] OK: Charlie Brown Jr. - Quinta-Feira
+  [288/1221] OK: Sambô - Nobre Cidadão - Ao Vivo
+  [289/1221] OK: Charlie Brown Jr. - O Coro Vai Comê
+  [290/1221] OK: Leoni - Garotos II - O Outro Lado
+  [291/1221] OK: Lorena Simpson;Devir - All of Me - Acoustic
+  [292/1221] OK: Charlie Brown Jr. - Camisa 10 Joga Bola Até Na Chuva
+  [293/1221] OK: Ls Jack - Meu sossego
+  [294/1221] OK: Detonautas - Até quando esperar
+  [295/1221] OK: Sublime - Doin' Time
+  [296/1221] OK: Frejat - Túnel do tempo
+  [297/1221] OK: Lukas Graham - Mama Said
+  [298/1221] OK: Sambô - Crazy
+  [299/1221] OK: Black Eyed Peas - Don't Phunk With My Heart
+  [300/1221] OK: Rihanna;Mikky Ekko - Stay
+  [301/1221] OK: Marcelo Falcão;Toni Garrido - Refletir (Resista)
+  [302/1221] OK: FUN7;Sambô - Boa Sorte
+  [303/1221] OK: Papas Da Língua - Blusinha Branca
+  [304/1221] OK: The Offspring - Self Esteem
+  [305/1221] OK: The Police - Roxanne
+  [306/1221] OK: The Offspring - Want You Bad
+  [307/1221] OK: Sambô - Andança
+  [308/1221] OK: Marcelo Falcão - Hoje eu decidi
+  [309/1221] OK: Grupo Versão! - ...Baby One More Time - Ao Vivo
+  [310/1221] OK: Ls Jack - Uma carta
+  [311/1221] OK: The Rolling Stones - Sympathy For The Devil - 50th Anniversary Edition
+  [312/1221] OK: Red Hot Chili Peppers - Slow Cheetah
+  [313/1221] OK: Barão Vermelho - Por Você - Acústica
+  [314/1221] OK: Mary J. Blige - Family Affair
+  [315/1221] OK: O Rappa - Sentimento - Ao vivo
+  [316/1221] OK: Natiruts;Melim - De Tanto Sol (Acústico)
+  [317/1221] OK: Charlie Brown Jr. - Champanhe E Água Benta
+  [318/1221] OK: Sambô - Fantasy
+  [319/1221] OK: Chumbawamba - Tubthumping - Radio Edit
+  [320/1221] OK: Marcelo Falcão;Filipe Ret - Louco pra Voltar
+  [321/1221] OK: Faith No More - Epic
+  [322/1221] OK: Jota Quest - Tão Bem
+  [323/1221] OK: The Neighbourhood - Sweater Weather
+  [324/1221] OK: Red Hot Chili Peppers - Higher Ground - Remastered 2003
+  [325/1221] OK: Faul - Something New
+  [326/1221] OK: Charlie Brown Jr. - Hoje Eu Acordei Feliz
+  [327/1221] OK: The Rolling Stones - Paint It, Black
+  [328/1221] OK: Sia - Unstoppable
+  [329/1221] OK: Red Hot Chili Peppers - Fortune Faded - 2014 Remaster
+  [330/1221] OK: AC/DC - Hells Bells - Live at River Plate Stadium, Buenos Aires, Argentina - December 2009
+  [331/1221] OK: Red Hot Chili Peppers - Wet Sand
+  [332/1221] OK: The Beatles - Here Comes The Sun - Remastered 2009
+  [333/1221] OK: Sambô - Valerie - Ao Vivo
+  [334/1221] OK: Sambô;Di Ferrero - Os Cegos do Castelo - Ao Vivo
+  [335/1221] OK: Gym Class Heroes;Adam Levine - Stereo Hearts (feat. Adam Levine)
+  [336/1221] OK: Marvin Gaye;Kygo - Sexual Healing - Kygo Remix
+  [337/1221] OK: Billy Joel - Vienna
+  [338/1221] OK: Simple Minds - Don't You (Forget About Me)
+  [339/1221] OK: Big Mountain - Baby, I Love Your Way
+  [340/1221] OK: Eagle-Eye Cherry - Save Tonight
+  [341/1221] OK: Mark Ronson;Amy Winehouse - Valerie (feat. Amy Winehouse) - Version Revisited
+  [342/1221] OK: Black Sabbath - Paranoid - 2009 Remaster
+  [343/1221] OK: Stone Temple Pilots - Plush
+  [344/1221] OK: Panic! At The Disco - High Hopes
+  [345/1221] OK: Led Zeppelin - Whole Lotta Love - 1990 Remaster
+  [346/1221] OK: Detonautas - Só nós 2
+  [347/1221] OK: Los Hermanos - Primavera
+  [348/1221] OK: The Lumineers - Ho Hey
+  [349/1221] OK: Martin Jensen - Solo Dance
+  [350/1221] OK: Red Hot Chili Peppers - Black Summer
+  [351/1221] OK: Papas Da Língua - Pequeno Grande Amor
+  [352/1221] OK: Ls Jack - Amanhã não se sabe
+  [353/1221] OK: Daft Punk - One More Time
+  [354/1221] OK: Red Hot Chili Peppers - Parallel Universe
+  [355/1221] OK: Tones And I - Dance Monkey
+  [356/1221] OK: Creedence Clearwater Revival - Fortunate Son
+  [357/1221] OK: David Guetta;Flo Rida;Nicki Minaj - Where Them Girls At (feat. Nicki Minaj & Flo Rida)
+  [358/1221] OK: The Strokes - Last Nite
+  [359/1221] OK: Kygo;Parson James - Stole the Show
+  [360/1221] OK: The Archies - Sugar Sugar
+  [361/1221] OK: Eve;Gwen Stefani;Stargate - Let Me Blow Ya Mind - Stargate Remix
+  [362/1221] OK: Flo Rida;Robin Thicke;Verdine White - I Don't Like It, I Love It (feat. Robin Thicke & Verdine White)
+  [363/1221] OK: Jota Quest - Tudo Está Parado - Radio Mix
+  [364/1221] OK: Madcon;Ray Dalton - Don't Worry (with Ray Dalton) - Radio Edit
+  [365/1221] OK: Bamdamel - Prefixo de verão
+  [366/1221] OK: Gabriel O Pensador;Jorge Ben Jor - Solitário Surfista / Surfista Solitário
+  [367/1221] OK: The Notorious B.I.G.;Mase;Diddy - Mo Money Mo Problems (feat. Puff Daddy & Mase) - 2014 Remaster
+  [368/1221] OK: Papas Da Língua - Sorte
+  [369/1221] OK: Raimundos - Sereia da Pedreira - Ao Vivo | Acústico
+  [370/1221] OK: Dire Straits - Sultans Of Swing
+  [371/1221] OK: Royal Gigolos - California Dreamin' 2k23 - Tek-House Extended Mix
+  [372/1221] OK: Jet - Are You Gonna Be My Girl
+  [373/1221] OK: Ramada - Clap Your Hands
+  [374/1221] OK: Imagine Dragons - Radioactive
+  [375/1221] OK: O Rappa - O que sobrou do céu
+  [376/1221] OK: Sambô - Can't Buy Me Love
+  [377/1221] OK: Os Paralamas Do Sucesso;Pitty - Tendo A Lua - Ao Vivo
+  [378/1221] OK: Spin Doctors - Two Princes
+  [379/1221] OK: Justin Timberlake - What Goes Around.../...Comes Around (Interlude)
+  [380/1221] OK: Eminem;Nate Dogg - Till I Collapse
+  [381/1221] OK: Rick Astley - Never Gonna Give You Up
+  [382/1221] OK: O Rappa - Monstro invisível
+  [383/1221] OK: Eve;Gwen Stefani - Let Me Blow Ya Mind
+  [384/1221] OK: Grenada - Superstar (Radio Mix)
+  [385/1221] OK: David Guetta;Chris Willis - Love Is Gone
+  [386/1221] OK: Duran Duran - Ordinary World
+  [387/1221] OK: Redbone - Come and Get Your Love - Single Version
+  [388/1221] OK: Biquini Cavadão;Renato Russo - Múmias / Música Incidental: Wrap
+  [389/1221] OK: Skank;Roberta Campos - Simplesmente
+  [390/1221] OK: Papas Da Língua - Ela Vai Passar
+  [391/1221] OK: Os Paralamas Do Sucesso - O Calibre
+  [392/1221] OK: David Guetta;Rihanna - Who's That Chick ? (feat. Rihanna) - Single Version
+  [393/1221] OK: Creed - My Sacrifice
+  [394/1221] OK: Skank - Ela Me Deixou
+  [395/1221] OK: Kygo;Selena Gomez - It Ain't Me (with Selena Gomez)
+  [396/1221] OK: Tears For Fears - Shout
+  [397/1221] OK: Royal Gigolos - California Dreamin' 2k23 - Tek-House Mix
+  [398/1221] OK: Kings of Leon - Sex on Fire
+  [399/1221] OK: Alex Gaudino;Shena - Watch Out - Uk Radio Edit
+  [400/1221] OK: Linkin Park - BURN IT DOWN
+  [401/1221] OK: Dr. Dre;Snoop Dogg - Still D.R.E.
+  [402/1221] OK: Led Zeppelin - Immigrant Song - Remaster
+  [403/1221] OK: Pitbull;Jennifer Lopez;Claudia Leitte - We Are One (Ole Ola) [The Official 2014 FIFA World Cup Song] (feat. Jennifer Lopez & Claudia Leitte)
+  [404/1221] OK: Pearl Jam - Breath
+  [405/1221] OK: Tihuana - Que Ves - 2000 Digital Remaster
+  [406/1221] OK: Mario Winans;Enya;Diddy - I Don't Wanna Know (feat. Enya & P. Diddy) - 2016 Remaster
+  [407/1221] OK: Earth, Wind & Fire - Let's Groove
+  [408/1221] OK: Kid Cudi;Crookers - Day 'N' Nite - Crookers Remix
+  [409/1221] OK: Lady Gaga;Beyoncé - Telephone
+  [410/1221] OK: Leoni - Alice (Não Me Escreva Aquela Carta de Amor) / Conspiração Internacional - Ao Vivo
+  [411/1221] OK: Ms. Lauryn Hill - Doo Wop (That Thing)
+  [412/1221] OK: Marcelinho Da Lua;Seu Jorge - Cotidiano
+  [413/1221] OK: Tiko's Groove;Gosha - I Can't Get Nothing - Extended
+  [414/1221] OK: Billie Eilish - bad guy
+  [415/1221] OK: Jason Mraz - Love Someone
+  [416/1221] OK: Foo Fighters - All My Life
+  [417/1221] OK: Miley Cyrus;Tiësto - Malibu - Tiësto Remix
+  [418/1221] OK: Norah Jones - Don't Know Why
+  [419/1221] OK: The Cure - Friday I'm In Love
+  [420/1221] OK: Three Days Grace - I Hate Everything About You
+  [421/1221] OK: Sebastian Ingrosso;Tommy Trash;John Martin - Reload - Radio Edit
+  [422/1221] OK: Gala;Molella;Phil Jay - Freed From Desire
+  [423/1221] OK: Audioslave - Revelations
+  [424/1221] OK: Rage Against The Machine - Bulls On Parade
+  [425/1221] OK: Creed - Higher
+  [426/1221] OK: Mayra;Bruno Martini;Di Fabianno - L'amour toujours
+  [427/1221] OK: Eve;Drag-On - Got What You Need
+  [428/1221] OK: Aerosmith - Pink
+  [429/1221] OK: Eminem - Not Afraid
+  [430/1221] OK: Audioslave - Cochise
+  [431/1221] OK: Fat Family - Jeito Sexy
+  [432/1221] OK: Desaparecidos - Fiesta Loca - Radio Edit
+  [433/1221] OK: R.E.M. - Shiny Happy People
+  [434/1221] OK: Alicia Keys - If I Ain't Got You
+  [435/1221] OK: Jack e Chocolate;DJ Marlboro - Um Morto Muito Louco
+  [436/1221] OK: Pearl Jam - Once
+  [437/1221] OK: Pearl Jam - Porch
+  [438/1221] OK: Oba Oba Samba House - Mistérios / Tempo Ao Tempo
+  [439/1221] OK: Red Hot Chili Peppers - Look Around
+  [440/1221] OK: Sugar Ray - Every Morning
+  [441/1221] OK: Nirvana - Rape Me
+  [442/1221] OK: Ls Jack - Sem Radar
+  [443/1221] OK: Chimarruts - Aquarela (Acquarello) - Ao Vivo
+  [444/1221] OK: Foo Fighters - My Hero
+  [445/1221] OK: Seu Jorge;Alexandre Pires - Eu Sou o Samba - Ao Vivo
+  [446/1221] OK: Incubus - Drive
+  [447/1221] OK: The Rolling Stones - Jumpin' Jack Flash
+  [448/1221] OK: The Offspring;Redman - Original Prankster
+  [449/1221] OK: Foo Fighters - The Pretender
+  [450/1221] OK: Lenny Kravitz - Are You Gonna Go My Way
+  [451/1221] OK: Sublime - What I Got
+  [452/1221] OK: Red Hot Chili Peppers - Sick Love
+  [453/1221] OK: U2 - Stuck In A Moment You Can't Get Out Of
+  [454/1221] OK: GAMPER & DADONI;Emily Roberts - Bittersweet Symphony
+  [455/1221] OK: Terra Samba - Tá Tirando Onda - Ao Vivo
+  [456/1221] OK: O Surto - A Cera
+  [457/1221] OK: Majestic;Boney M. - Rasputin
+  [458/1221] OK: Charlie Brown Jr. - I Feel So Good Today
+  [459/1221] OK: System Of A Down - B.Y.O.B.
+  [460/1221] OK: Limão Rosa - Mariana
+  [461/1221] OK: Limão Rosa - Sheherazade Blues
+  [462/1221] OK: Måneskin - I WANNA BE YOUR SLAVE
+  [463/1221] OK: Taron Egerton - Rocket Man
+  [464/1221] OK: Ultraje a Rigor - Nada a Declarar - Ao Vivo
+  [465/1221] OK: Legião Urbana - Vinte E Nove
+  [466/1221] OK: Raimundos - Aquela
+  [467/1221] OK: Crash Test Dummies - Mmm Mmm Mmm Mmm
+  [468/1221] OK: Morrissey - Suedehead - 2011 Remaster
+  [469/1221] OK: Rage Against The Machine - Killing In The Name
+  [470/1221] OK: No Doubt - Don't Speak
+  [471/1221] OK: Talking Heads - Psycho Killer
+  [472/1221] OK: Marcelo Falcão;Raimundos - Puteiro em João Pessoa
+  [473/1221] OK: Legião Urbana - Metal Contra As Nuvens - Ao Vivo Em São Paulo / 1999
+  [474/1221] OK: Legião Urbana - Faroeste Caboclo
+  [475/1221] OK: Red Hot Chili Peppers - Dani California
+  [476/1221] OK: Dire Straits - Lady Writer
+  [477/1221] OK: Counting Crows - Accidentally In Love - From "Shrek 2" Soundtrack
+  [478/1221] OK: Kool & The Gang - Celebration
+  [479/1221] OK: Bob Dylan - Hurricane
+  [480/1221] OK: Bee Gees - Stayin' Alive - Remastered Version
+  [481/1221] OK: Iggy Pop - The Passenger
+  [482/1221] OK: Deep Purple - Smoke on the Water
+  [483/1221] OK: Prince - Purple Rain
+  [484/1221] OK: Twisted Sister - We're Not Gonna Take It
+  [485/1221] OK: Sr. Banana;Francinne;Labarca - Pura Confusão (feat. Francinne & Labarca)
+  [486/1221] OK: LISTENBEE;Naz Tokio - Save Me
+  [487/1221] OK: Elvis Presley;Junkie XL - A Little Less Conversation - JXL Radio Edit Remix
+  [488/1221] OK: LUDMILLA;Felipe Araújo - Clichê (Participação especial de Felipe Araújo)
+  [489/1221] OK: Lauv - I Like Me Better
+  [490/1221] OK: Ally Brooke;Tyga - Low Key (feat. Tyga)
+  [491/1221] OK: Clau;Cortesia Da Casa;Haikaiss - Pouca Pausa
+  [492/1221] OK: Jorge & Mateus - Pra Sempre Com Você - Ao Vivo
+  [493/1221] OK: The Chainsmokers;5 Seconds of Summer - Who Do You Love
+  [494/1221] OK: Ja Rule;Ashanti - Always On Time
+  [495/1221] OK: Grits;TobyMac - Ooh Ahh (My Life Be Like) (feat. Toby Mac)
+  [496/1221] OK: David Guetta;Chris Willis;Fergie;LMFAO - Gettin' Over You (feat. Fergie & LMFAO)
+  [497/1221] OK: Chuckie;LMFAO;Lil Jon - Let The Bass Kick In Miami - Exclusive 10th Anniversary Edit
+  [498/1221] OK: LMFAO - Sorry For Party Rocking
+  [499/1221] OK: LMFAO - Sexy And I Know It
+  [500/1221] OK: LMFAO;Lauren Bennett;GoonRock - Party Rock Anthem
+  [501/1221] OK: Elvis Presley - My Way - Live at The Honolulu International Center, Hawaii January 12, 1973
+  [502/1221] OK: Elvis Presley - I Got a Woman
+  [503/1221] OK: Elvis Presley - I Want You, I Need You, I Love You
+  [504/1221] OK: Elvis Presley - Don't Be Cruel
+  [505/1221] OK: Elvis Presley - Blue Suede Shoes
+  [506/1221] OK: Elvis Presley - Viva Las Vegas
+  [507/1221] OK: Elvis Presley - Love Me Tender - From the 20th Century-Fox CinemaScope Production, "Love Me Tender"
+  [508/1221] OK: Elvis Presley - Hound Dog
+  [509/1221] OK: Elvis Presley - Burning Love
+  [510/1221] OK: Elvis Presley - Heartbreak Hotel
+  [511/1221] OK: Elvis Presley - Jailhouse Rock
+  [512/1221] OK: Bryan Adams - Heaven - MTV Unplugged Version
+  [513/1221] OK: Bad Bunny;Drake - MIA (feat. Drake)
+  [514/1221] OK: Marshmello;Bastille - Happier
+  [515/1221] OK: Mida - Believe
+  [516/1221] OK: Kungs;Ephemerals - I Feel So Bad
+  [517/1221] OK: Drake - Passionfruit
+  [518/1221] OK: Ofenbach - Be Mine
+  [519/1221] OK: Bruno Martini;ADORA - Sun Goes Down
+  [520/1221] OK: Shakira - Me Enamoré
+  [521/1221] OK: Maluma - Felices los 4
+  [522/1221] OK: Kungs;Jamie N Commons - Don't You Know - Radio Edit
+  [523/1221] OK: Alan Walker - Faded
+  [524/1221] OK: Flo Rida - My House
+  [525/1221] OK: Pitbull;Ne-Yo - Time of Our Lives
+  [526/1221] OK: Kesha - Die Young
+  [527/1221] OK: Pitbull;John Ryan - Fireball (feat. John Ryan)
+  [528/1221] OK: Rusted Root - Send Me on My Way
+  [529/1221] OK: Chris Brown - Forever
+  [530/1221] OK: Robin Schulz;Francesco Yates - Sugar (feat. Francesco Yates)
+  [531/1221] OK: MAGIC!;Zedd - Rude - Zedd Remix
+  [532/1221] OK: Jonas Blue;Dakota - Fast Car
+  [533/1221] OK: The Outfield - Your Love
+  [534/1221] OK: Selena Gomez - Hands To Myself
+  [535/1221] OK: Mike Posner;Seeb - I Took A Pill In Ibiza - Seeb Remix
+  [536/1221] OK: Timbaland;OneRepublic - Apologize
+  [537/1221] OK: Ed Sheeran - Don't
+  [538/1221] OK: Armin van Buuren;Mr. Probz - Another You
+  [539/1221] OK: R. City;Adam Levine - Locked Away (feat. Adam Levine)
+  [540/1221] OK: J Balvin - Ginza
+  [541/1221] OK: Enrique Iglesias;Descemer Bueno;Gente De Zona - Bailando - Spanish Version
+  [542/1221] OK: Flo Rida - Club Can't Handle Me (feat. David Guetta) - From the Step Up 3D Soundtrack
+  [543/1221] OK: Pitbull;AFROJACK;Ne-Yo;Nayer - Give Me Everything (feat. Nayer)
+  [544/1221] OK: Shaggy;Rik Rok - It Wasn't Me
+  [545/1221] OK: Lilly Wood and The Prick;Robin Schulz - Prayer in C - Robin Schulz Radio Edit
+  [546/1221] OK: Milky Chance - Stolen Dance
+  [547/1221] OK: LFO - Summer Girls
+  [548/1221] OK: Daft Punk - One More Time - Radio Edit
+  [549/1221] OK: Shaggy;Rik Rok - It Wasn't Me
+  [550/1221] OK: New Radicals - You Get What You Give
+  [551/1221] OK: Supergrass - Alright
+  [552/1221] OK: Robbie Williams - Let Me Entertain You
+  [553/1221] OK: Nirvana - Come As You Are
+  [554/1221] OK: Lenny Kravitz - It Ain't Over 'Til It's Over
+  [555/1221] OK: Crazy Town - Butterfly
+  [556/1221] OK: 4 Non Blondes - What's Up?
+  [557/1221] OK: Coolio;L.V. - Gangsta's Paradise
+  [558/1221] OK: Felipe Araújo;Ferrugem - Atrasadinha - Ao Vivo
+  [559/1221] OK: Allan Júnior - Sofazinho de Dois Lugares
+  [560/1221] OK: Cheiro de Amor - Vai Sacudir, Vai Abalar - Ao Vivo
+  [561/1221] OK: K'NAAN;David Bisbal - Wavin' Flag - Coca-Cola® Spanish Celebration Mix
+  [562/1221] OK: Nelly - Just A Dream
+  [563/1221] OK: Imagine Dragons;Broiler - Shots - Broiler Remix
+  [564/1221] OK: Echosmith - Cool Kids
+  [565/1221] OK: Jess Glynne - Hold My Hand
+  [566/1221] OK: Morgan Page;The Outfield - Your Love (feat. The Outfield)
+  [567/1221] OK: Lagum;Ana Gabriela - Deixa (feat. Ana Gabriela)
+  [568/1221] OK: Lost Frequencies;Janieck Devy - Reality - Radio Edit
+  [569/1221] OK: T.I.;Rihanna - Live Your Life - feat. Rihanna
+  [570/1221] OK: Gente De Zona;Los Del Rio - Mas Macarena (feat. Los Del Rio)
+  [571/1221] OK: Dubdisko - Banho de Lua
+  [572/1221] OK: Freischwimmer;CALVO - California Dreamin - Calvo Remix
+  [573/1221] OK: Scatman John - Scatman (Ski-Ba-Bop-Ba-Dop-Bop) - Basic Radio
+  [574/1221] OK: Zé Ramalho - Táxi Lunar (Ao Vivo)
+  [575/1221] OK: Turma do Pagode - Camisa 10 - Ao Vivo
+  [576/1221] OK: Sorriso Maroto - Dependente
+  [577/1221] OK: IZA - Dona de mim
+  [578/1221] OK: Gavin James - Always
+  [579/1221] OK: Justin Timberlake - Mirrors
+  [580/1221] OK: The Turtles - Happy Together
+  [581/1221] OK: Square Heads - Happy
+  [582/1221] OK: Planta E Raiz - Oh Chuva
+  [583/1221] OK: Planta E Raiz - Com Certeza
+  [584/1221] OK: Planta E Raiz - Aquele Lugar
+  [585/1221] OK: Dope - Debonaire
+  [586/1221] OK: Shakira;El Cata - Loca (feat. El Cata)
+  [587/1221] OK: Lulu Santos - Como uma Onda - Ao Vivo
+  [588/1221] OK: Lady Gaga;Bradley Cooper - Shallow
+  [589/1221] OK: Vitor Kley;Bruno Martini - Morena
+  [590/1221] OK: Maria Gadú - Quase Sem Querer - Ao Vivo
+  [591/1221] OK: DENNIS;Bruno Martini;Vitin - Sou Teu Fã
+  [592/1221] OK: Camila Cabello - Something's Gotta Give
+  [593/1221] OK: Camila Cabello - In the Dark
+  [594/1221] OK: Camila Cabello - Never Be the Same
+  [595/1221] OK: Calvin Harris;Dua Lipa - One Kiss (with Dua Lipa)
+  [596/1221] OK: The Chainsmokers;Coldplay - Something Just Like This
+  [597/1221] OK: Kygo;Justin Jesso - Stargazing
+  [598/1221] OK: Camila Cabello - All These Years
+  [599/1221] OK: DJ Khaled;Rihanna;Bryson Tiller - Wild Thoughts (feat. Rihanna & Bryson Tiller)
+  [600/1221] OK: Alesso;Nico & Vinz - I Wanna Know
+  [601/1221] OK: The Weeknd;Kendrick Lamar - Pray For Me (with Kendrick Lamar)
+  [602/1221] OK: Camila Cabello - She Loves Control
+  [603/1221] OK: Adele - Water Under the Bridge
+  [604/1221] OK: Projota - Rebeldia
+  [605/1221] OK: Drake - God's Plan
+  [606/1221] OK: Fifth Harmony - That's My Girl
+  [607/1221] OK: Lady Gaga - Million Reasons
+  [608/1221] OK: Jonas Blue;Joe Jonas - I See Love - From Hotel Transylvania 3
+  [609/1221] OK: Adele - Send My Love (To Your New Lover)
+  [610/1221] OK: Nando Reis - Só Posso Dizer (São Paulo)
+  [611/1221] OK: Di Ferrero - Sentença
+  [612/1221] OK: Maroon 5;Future - Cold
+  [613/1221] OK: Drake;Michael Jackson - Don’t Matter To Me (with Michael Jackson)
+  [614/1221] OK: Jota Quest - Morrer de Amor - Acústico
+  [615/1221] OK: Bruno Mars;Cardi B - Finesse - Remix; feat. Cardi B
+  [616/1221] OK: Ed Sheeran;Beyoncé - Perfect Duet (Ed Sheeran & Beyoncé)
+  [617/1221] OK: Mr. Probz - Space for Two
+  [618/1221] OK: Rag'n'Bone Man - Human
+  [619/1221] OK: Camila Cabello - Never Be the Same - Radio Edit
+  [620/1221] OK: Twenty One Pilots - Heathens
+  [621/1221] OK: Rihanna - Needed Me
+  [622/1221] OK: Tiësto;Bright Sparks - On My Way
+  [623/1221] OK: Taylor Swift;Ed Sheeran;Future - End Game
+  [624/1221] OK: Alok;Zeeba;iRO - Ocean
+  [625/1221] OK: Luis Fonsi;Daddy Yankee - Despacito (Featuring Daddy Yankee)
+  [626/1221] OK: Marshmello;Khalid - Silence
+  [627/1221] OK: Tiësto;Bright Sparks - On My Way
+  [628/1221] OK: Projota - Oh Meu Deus
+  [629/1221] OK: Camila Cabello;Young Thug - Havana (feat. Young Thug)
+  [630/1221] OK: DJ Snake;Selena Gomez;Ozuna;Cardi B - Taki Taki (with Selena Gomez, Ozuna & Cardi B)
+  [631/1221] OK: Anitta;J Balvin - Downtown
+  [632/1221] OK: A Banda Mais Bonita da Cidade;Deeplick - Oração (Deeplick Remix) - Faixa Bônus
+  [633/1221] OK: Camila Cabello - Real Friends
+  [634/1221] OK: Harry Styles - Sign of the Times
+  [635/1221] OK: The Weeknd;Daft Punk - I Feel It Coming
+  [636/1221] OK: Alok;Sevenn - BYOB
+  [637/1221] OK: Vitor Kley;Dubdogz - O Sol (Dubdogz Remix)
+  [638/1221] OK: Camila Cabello - Into It
+  [639/1221] OK: Eminem;Ed Sheeran - River (feat. Ed Sheeran)
+  [640/1221] OK: Jota Quest;Marcelo Falcão - Você Precisa de Alguém (feat. Marcelo Falcão) - Acústico
+  [641/1221] OK: Camila Cabello - Inside Out
+  [642/1221] OK: TIAGO IORC - Amei Te Ver - Acústica
+  [643/1221] OK: Silva;Anitta;Bhaskar - Fica Tudo Bem - Bhaskar Remix
+  [644/1221] OK: Calvin Harris;Sam Smith;Jessie Reyez - Promises (with Sam Smith)
+  [645/1221] OK: Alok;Bruno Martini;Zeeba - Hear Me Now
+  [646/1221] OK: Taylor Swift - Look What You Made Me Do
+  [647/1221] OK: Coldplay - Hymn for the Weekend
+  [648/1221] OK: O Rappa - Intervalo entre carros - Ao vivo
+  [649/1221] OK: Martin Garrix;Dua Lipa - Scared to Be Lonely
+  [650/1221] OK: Kungs;Cookin' On 3 Burners - This Girl - Kungs Vs. Cookin' On 3 Burners
+  [651/1221] OK: Camila Cabello - Consequences
+  [652/1221] OK: Clean Bandit;Demi Lovato - Solo (feat. Demi Lovato)
+  [653/1221] OK: Katy Perry;Skip Marley - Chained To The Rhythm
+  [654/1221] OK: Jetlag Music;Ana Vilela - Trem-Bala
+  [655/1221] OK: Drake - Nice For What
+  [656/1221] OK: Maroon 5;Cardi B - Girls Like You (feat. Cardi B) - Cardi B Version
+  [657/1221] OK: TW3LV;Jack Wilby - Together
+  [658/1221] OK: Drake;Wizkid;Kyla - One Dance
+  [659/1221] OK: Ariana Grande - no tears left to cry
+  [660/1221] OK: Red Hot Chili Peppers - Road Trippin'
+  [661/1221] OK: Red Hot Chili Peppers - Universally Speaking
+  [662/1221] OK: Red Hot Chili Peppers - Stadium Arcadium
+  [663/1221] OK: Red Hot Chili Peppers - The Adventures of Rain Dance Maggie
+  [664/1221] OK: Red Hot Chili Peppers - Snow (Hey Oh)
+  [665/1221] OK: Red Hot Chili Peppers - Hump de Bump
+  [666/1221] OK: Red Hot Chili Peppers - Tell Me Baby
+  [667/1221] OK: Red Hot Chili Peppers - Easily
+  [668/1221] OK: Red Hot Chili Peppers - Under the Bridge
+  [669/1221] OK: Red Hot Chili Peppers - Breaking the Girl
+  [670/1221] OK: Red Hot Chili Peppers - The Zephyr Song
+  [671/1221] OK: Red Hot Chili Peppers - Give It Away
+  [672/1221] OK: Red Hot Chili Peppers - Can't Stop
+  [673/1221] OK: Red Hot Chili Peppers - Scar Tissue
+  [674/1221] OK: Red Hot Chili Peppers - I Like Dirt
+  [675/1221] OK: Red Hot Chili Peppers - Otherside
+  [676/1221] OK: Red Hot Chili Peppers - Around the World
+  [677/1221] OK: Red Hot Chili Peppers - By the Way
+  [678/1221] OK: Capital Inicial - Mais - Ao Vivo
+  [679/1221] OK: Capital Inicial - O Mundo - Ao Vivo
+  [680/1221] OK: Ana Carolina - Encostar na Tua
+  [681/1221] OK: Capital Inicial - Should I Stay or Should I Go - Ao Vivo
+  [682/1221] OK: Jota Quest - Já Foi - Ao Vivo
+  [683/1221] OK: Skank - Canção Noturna
+  [684/1221] OK: Skank - Esquecimento
+  [685/1221] OK: Jota Quest - Na Moral - Ao Vivo
+  [686/1221] OK: Capital Inicial - Depois da Meia Noite - Ao Vivo
+  [687/1221] OK: Jota Quest - Além do Horizonte
+  [688/1221] OK: Skank - Saideira
+  [689/1221] OK: Skank - Três Lados
+  [690/1221] OK: Jota Quest - Libere A Mente
+  [691/1221] OK: Skank;Michael Fossenkemper - Tão Seu
+  [692/1221] OK: Capital Inicial - Veraneio Vascaína - Ao Vivo
+  [693/1221] OK: Jota Quest - Tempos Modernos - Live from Belo Horizonte
+  [694/1221] OK: Skank - Vou Deixar
+  [695/1221] OK: Seu Jorge - Burguesinha
+  [696/1221] OK: Pitty - Me Adora
+  [697/1221] OK: Charlie Brown Jr. - Tudo Que Ela Gosta De Escutar (Ao Vivo)
+  [698/1221] OK: Jota Quest - Só Hoje
+  [699/1221] OK: Jota Quest - Sempre Assim - Ao Vivo
+  [700/1221] OK: Pitty - Pulsos - Ao Vivo
+  [701/1221] OK: Jota Quest;Arnaldo Antunes - Tanto Faz (feat. Arnaldo Antunes) - Ao Vivo
+  [702/1221] OK: Charlie Brown Jr.;Negra Li - Não É Sério - Acoustic
+  [703/1221] OK: Pitty - Máscara - Ao Vivo
+  [704/1221] OK: Pitty - Admirável Chip Novo - Ao Vivo
+  [705/1221] OK: Skank - Jackie Tequila
+  [706/1221] OK: Pitty - Déjá Vu - Ao Vivo
+  [707/1221] OK: Capital Inicial - Como Se Sente - Ao Vivo
+  [708/1221] OK: Skank - Vamos Fugir
+  [709/1221] OK: Skank;Emicida - Presença (feat. Emicida) - Versão Estúdio
+  [710/1221] OK: Jota Quest - Fácil - Ao Vivo
+  [711/1221] OK: Capital Inicial - Que País é Esse? - Ao Vivo
+  [712/1221] OK: Capital Inicial - Quatro Vezes Você - Ao Vivo
+  [713/1221] OK: Charlie Brown Jr. - Meu Novo Mundo
+  [714/1221] OK: Jota Quest - O Que Eu Também Não Entendo - Ao Vivo
+  [715/1221] OK: Jota Quest - Um dia Pra Não Se Esquecer
+  [716/1221] OK: Skank - Mil Acasos - Ao Vivo
+  [717/1221] OK: Skank - Acima do Sol - Ao Vivo
+  [718/1221] OK: Jota Quest;Thaíde - Por mim e por Você (feat. Thaíde) - Ao Vivo
+  [719/1221] OK: Pitty - Memórias - Ao Vivo
+  [720/1221] OK: Detonautas - Quando o sol se for
+  [721/1221] OK: Jota Quest - Encontrar Alguém - Ao Vivo
+  [722/1221] OK: Skank - Garota Nacional
+  [723/1221] OK: Charlie Brown Jr. - Ela Vai Voltar (Todos Os Defeitos De Uma Mulher Perfeita)
+  [724/1221] OK: Skank - Acima do Sol - Ao Vivo
+  [725/1221] OK: Jota Quest - Vou pra Aí - Ao Vivo
+  [726/1221] OK: Skank - Balada do Amor Inabalável
+  [727/1221] OK: Seu Jorge - Carolina
+  [728/1221] OK: Jota Quest - As Dores do Mundo - Ao Vivo
+  [729/1221] OK: Charlie Brown Jr. - Pontes Indestrutíveis
+  [730/1221] OK: Skank - Resposta
+  [731/1221] OK: Pitty - Equalize
+  [732/1221] OK: Capital Inicial - À Sua Maneira (De Música Ligera) - Ao Vivo
+  [733/1221] OK: Capital Inicial - Independência
+  [734/1221] OK: Legião Urbana - O Teatro Dos Vampiros - Ao Vivo Em São Paulo / 1999
+  [735/1221] OK: Charlie Brown Jr. - Te Levar Daqui (Ao Vivo)
+  [736/1221] OK: Jota Quest - Morrer de Amor - Radio Version
+  [737/1221] OK: Pitty - Semana Que Vem - Ao Vivo
+  [738/1221] OK: Jota Quest - Do Seu Lado - Acústico
+  [739/1221] OK: David Guetta;Kelly Rowland - When Love Takes Over (feat. Kelly Rowland)
+  [740/1221] OK: Bruno & Marrone - Só pro Meu Prazer - Ao Vivo
+  [741/1221] OK: Pearl Jam - Soldier of Love
+  [742/1221] OK: The Cranberries - Linger
+  [743/1221] OK: Gabriel O Pensador;Lulu Santos - Astronauta (feat. Lulu Santos)
+  [744/1221] OK: Fugees - Fu-Gee-La
+  [745/1221] OK: U2 - I Still Haven't Found What I'm Looking For - Remastered 2007
+  [746/1221] OK: Lou Bega - Mambo No. 5 (A Little Bit of...)
+  [747/1221] OK: Sublime - Santeria
+  [748/1221] OK: The Offspring - The Kids Aren't Alright
+  [749/1221] OK: Rastapé - Um Anjo do Céu
+  [750/1221] OK: Cássia Eller - O Segundo Sol - Ao Vivo
+  [751/1221] OK: The Fray - Over My Head (Cable Car)
+  [752/1221] OK: Scorpions - Wind Of Change
+  [753/1221] OK: Inner Circle - Sweat (A La La La La Long)
+  [754/1221] OK: Terra Samba - Liberar Geral - Live
+  [755/1221] OK: Raimundos - O Pão da Minha Prima / Monkey Man - Ao Vivo | Acústico
+  [756/1221] OK: Gnarls Barkley;CeeLo Green;Danger Mouse - Crazy
+  [757/1221] OK: Raimundos - Eu Quero Ver o Oco - Ao Vivo | Acústico
+  [758/1221] OK: Vanessa Da Mata - Ai, Ai, Ai...
+  [759/1221] OK: The Underdog Project - Remember (Radio Cut)
+  [760/1221] OK: Raimundos - Carrão de dois - Ao vivo
+  [761/1221] OK: Terra Samba - Carrinho De Mao - Live
+  [762/1221] OK: Soulja Boy;Sammie - Kiss Me Thru The Phone
+  [763/1221] OK: Naldo Benny - Se Joga (feat Fat Joe)
+  [764/1221] OK: Cássia Eller - Luz Dos Olhos - Ao Vivo
+  [765/1221] OK: Akon - Don't Matter
+  [766/1221] OK: Terra Samba - Deus E Brasileiro - Live
+  [767/1221] OK: Ja Rule;R. Kelly;Ashanti - Wonderful
+  [768/1221] OK: Marcelo D2 - Qual E
+  [769/1221] OK: The Offspring - Why Don't You Get A Job
+  [770/1221] OK: Raimundos - Me Lambe - Ao Vivo | Acústico
+  [771/1221] OK: Edward Maya;Vika Jigulina - Stereo Love - Original
+  [772/1221] OK: Frejat - Puro Êxtase - Ao Vivo
+  [773/1221] OK: Green Day - When I Come Around
+  [774/1221] OK: Natiruts - Andei Só - Ao Vivo
+  [775/1221] OK: Chris Brown - Crawl
+  [776/1221] OK: Natiruts - Liberdade pra Dentro da Cabeça - Ao Vivo
+  [777/1221] OK: Frejat - Amor pra recomeçar
+  [778/1221] OK: Snoop Dogg;Pharrell Williams;Uncle Charlie Wilson - Beautiful
+  [779/1221] OK: Tribalistas - Velha Infancia - 2004 Digital Remaster;
+  [780/1221] OK: Naldo Benny - Exagerado
+  [781/1221] OK: Fugees - Ready or Not
+  [782/1221] OK: Gorillaz;De La Soul - Feel Good Inc.
+  [783/1221] OK: Natiruts - Is This Love - Ao Vivo
+  [784/1221] OK: U2 - With Or Without You
+  [785/1221] OK: Projota;Marcelo D2 - Elas Gostam Assim
+  [786/1221] OK: Chris Brown;Benny Benassi - Beautiful People - Radio Edit
+  [787/1221] OK: DJ Antoine;Kalenna - Welcome To St Tropez - Dj Antoine vc Mad Mark Remix
+  [788/1221] OK: Eric Prydz - Call On Me - Radio Edit
+  [789/1221] OK: Coldplay - Talk
+  [790/1221] OK: Armandinho - Reggae Das Tramandda
+  [791/1221] OK: Haddaway - What Is Love - 7" Mix
+  [792/1221] OK: Raimundos;Rick Campos - I Saw You Saying (That You Say That You Saw) - Ao Vivo | Acústico
+  [793/1221] OK: Foo Fighters - Learn to Fly
+  [794/1221] OK: Maroon 5 - Sunday Morning
+  [795/1221] OK: Timbaland;OneRepublic - Apologize
+  [796/1221] OK: Shakira;Wyclef Jean - Hips Don't Lie (feat. Wyclef Jean)
+  [797/1221] OK: Skank - Ainda Gosto Dela
+  [798/1221] OK: Alice Deejay - Better Off Alone
+  [799/1221] OK: Vanessa Carlton - A Thousand Miles - Single Version
+  [800/1221] OK: Fat Joe;Ja Rule;Ashanti - What's Luv? (feat. Ja-Rule & Ashanti)
+  [801/1221] OK: Falamansa - Oh! Chuva
+  [802/1221] OK: USHER;will.i.am - OMG
+  [803/1221] OK: Coldplay - Yellow
+  [804/1221] OK: U2 - New Year's Day
+  [805/1221] OK: Avril Lavigne - I'm with You
+  [806/1221] OK: Radiohead - Creep
+  [807/1221] OK: U2 - Beautiful Day
+  [808/1221] OK: Vanessa Da Mata;Ben Harper - Boa Sorte / Good Luck (feat. Ben Harper)
+  [809/1221] OK: Sabrina Carpenter - Can't Blame a Girl for Trying
+  [810/1221] OK: Aerosmith - Crazy
+  [811/1221] OK: Counting Crows - Accidentally In Love
+  [812/1221] OK: NX Zero - Cedo Ou Tarde
+  [813/1221] OK: Led Zeppelin - Stairway to Heaven - Remaster
+  [814/1221] OK: Dr. Dre;Snoop Dogg - The Next Episode
+  [815/1221] OK: Kesha - TiK ToK
+  [816/1221] OK: The Rolling Stones - Start Me Up - Remastered 2009
+  [817/1221] OK: Kid Abelha - Como Eu Quero - Ao Vivo
+  [818/1221] OK: Fernando & Sorocaba - Paga Pau
+  [819/1221] OK: Nando Reis;Cachorro Grande - Por Onde Andei - Ao Vivo
+  [820/1221] OK: Tiko's Groove feat. Gosha - I Don't Know What to Do - Radio Edit
+  [821/1221] OK: David Guetta;Akon - Sexy Bitch (feat. Akon)
+  [822/1221] OK: Diana King - I Say A Little Prayer
+  [823/1221] OK: Cássia Eller;Nando Reis - Relicário - Ao Vivo
+  [824/1221] OK: Kings of Leon - Use Somebody
+  [825/1221] OK: Biquini Cavadão - Vento Ventania - Ao Vivo
+  [826/1221] OK: Marcelo D2;Seu Jorge - Pode Acreditar (Meu Laiá Laiá) - Live
+  [827/1221] OK: Yolanda Be Cool & DCUP - We No Speak Americano (Original Mix)
+  [828/1221] OK: Marcelo D2;Claudya - Desabafo / Deixa Eu Dizer
+  [829/1221] OK: Coldplay - Clocks
+  [830/1221] OK: Sixpence None The Richer - Kiss Me
+  [831/1221] OK: Akon;Eminem - Smack That
+  [832/1221] OK: Rastapé - Colo de Menina
+  [833/1221] OK: MC Leozinho - Ela Só Pensa Em Beijar
+  [834/1221] OK: Daddy Yankee - Gasolina
+  [835/1221] OK: Falamansa - Xote Dos Milagres
+  [836/1221] OK: Lady Gaga - Poker Face
+  [837/1221] OK: Guns N' Roses - Don't Cry (Original)
+  [838/1221] OK: Naldo Benny - Amor de Chocolate
+  [839/1221] OK: Naldo Benny - Caipifruta
+  [840/1221] OK: Rihanna;JAŸ-Z - Umbrella
+  [841/1221] OK: Social Distortion - Story of My Life
+  [842/1221] OK: Baha Men - Who Let The Dogs Out
+  [843/1221] OK: Benny Benassi;The Biz - Satisfaction - Isak Original Extended
+  [844/1221] OK: Tihuana - Tropa De Elite
+  [845/1221] OK: Generation DJ - Love Generation
+  [846/1221] OK: Taio Cruz - Dynamite
+  [847/1221] OK: Gorillaz;Del The Funky Homosapien - Clint Eastwood
+  [848/1221] OK: B.o.B;Hayley Williams - Airplanes (feat. Hayley Williams of Paramore)
+  [849/1221] OK: Gwen Stefani;Akon - The Sweet Escape
+  [850/1221] OK: Snow Patrol - Chasing Cars
+  [851/1221] OK: Foo Fighters - Best of You
+  [852/1221] OK: Moony - I Don't Know Why - Radio Edit
+  [853/1221] OK: Maroon 5 - She Will Be Loved
+  [854/1221] OK: Raimundos - Puteiro Em João Pessoa - Ao Vivo | Acústico
+  [855/1221] OK: James Morrison - You Give Me Something
+  [856/1221] OK: Cascada - Every time we touch
+  [857/1221] OK: Magic Box - If You... - Disco Mix
+  [858/1221] OK: Raimundos;Ivete Sangalo - A Mais Pedida - Ao Vivo | Acústico
+  [859/1221] OK: Felipe Dylon - Musa Do Verão
+  [860/1221] OK: The Goo Goo Dolls - Iris
+  [861/1221] OK: Fugees - Killing Me Softly With His Song
+  [862/1221] OK: Eiffel 65;Gabry Ponte - Blue (Da Ba Dee) - Gabry Ponte Ice Pop Radio
+  [863/1221] OK: The Cult - She Sells Sanctuary (2009 Re-master)
+  [864/1221] OK: Maskavo - Asas
+  [865/1221] OK: Cidade Negra - Johny B. Goode (Johny B. Goode) [Acústico]
+  [866/1221] OK: Os Paralamas Do Sucesso - Cuide Bem Do Seu Amor - Ao Vivo No Rio De Janeiro / 2004
+  [867/1221] OK: Frejat - Por Você - Ao Vivo
+  [868/1221] OK: Naldo Benny - Sol da Minha Vida
+  [869/1221] OK: Robbie Williams - Angels
+  [870/1221] OK: Estelle - American Boy - Live
+  [871/1221] OK: Ian Carey;Michelle Shellers - Keep On Rising - Radio Mix
+  [872/1221] OK: Audioslave - Like a Stone
+  [873/1221] OK: Ciara;Jeezy - Never Ever (feat. Jeezy)
+  [874/1221] OK: Taio Cruz;Flo Rida - Hangover
+  [875/1221] OK: Pitbull - I Know You Want Me (Calle Ocho)
+  [876/1221] OK: Falamansa - Xote da Alegria
+  [877/1221] OK: Rihanna - You Da One
+  [878/1221] OK: Foster The People - Pumped Up Kicks
+  [879/1221] OK: Raimundos;Dinho Ouro Preto - Mulher de Fases - Ao Vivo | Acústico
+  [880/1221] OK: Guru Josh Project;Klaas - Infinity 2008 - Klaas Vocal Edit
+  [881/1221] OK: USHER;Alicia Keys - My Boo
+  [882/1221] OK: Yves Larock feat. Jaba - Rise Up - Radio Edit
+  [883/1221] OK: Natiruts - Natiruts Reggae Power - Ao Vivo
+  [884/1221] OK: Green Day - Welcome to Paradise
+  [885/1221] OK: The Offspring - Pretty Fly (For A White Guy)
+  [886/1221] OK: Semisonic - Closing Time
+  [887/1221] OK: Elvis Presley;JXL - A Little Less Conversation - JXL Radio Edit Remix
+  [888/1221] OK: House Boulevard;Samara - Set Me Free - Radio Edit
+  [889/1221] OK: Snoop Dogg - Sensual Seduction
+  [890/1221] OK: Van Halen - Can't Stop Lovin' You
+  [891/1221] OK: Raimundos - Reggae do Manero - Ao Vivo | Acústico
+  [892/1221] OK: Natiruts - Zóio de Lula - Ao Vivo
+  [893/1221] OK: Fergie - Big Girls Don't Cry (Personal)
+  [894/1221] OK: Busta Rhymes;Mariah Carey;Flipmode Squad - I Know What You Want (feat. Flipmode Squad)
+  [895/1221] OK: Claudinho & Buchecha - Fico Assim Sem Você
+  [896/1221] OK: Felipe Dylon - Deixa Disso
+  [897/1221] OK: Far East Movement;The Cataracs;DEV - Like A G6
+  [898/1221] OK: JoJo - Too Little, Too Late - Radio Version
+  [899/1221] OK: The Killers - Mr. Brightside
+  [900/1221] OK: Natiruts;Edu Ribeiro - Me Namora (feat. Edu Ribeiro) - Natiruts Reggae Brasil - Ao Vivo
+  [901/1221] OK: Tribalistas - Já Sei Namorar
+  [902/1221] OK: Katy Perry - Hot N Cold
+  [903/1221] OK: U2 - One
+  [904/1221] OK: Nelly;Kelly Rowland - Dilemma
+  [905/1221] OK: Ls Jack - Carla
+  [906/1221] OK: Banda Beijo - Bate Lata
+  [907/1221] OK: O Rappa - Vapor barato
+  [908/1221] OK: Keane - Everybody's Changing
+  [909/1221] OK: Bob Sinclar feat. Steve Edwards - World, Hold On
+  [910/1221] OK: U2 - Vertigo
+  [911/1221] OK: Rihanna - Shut Up And Drive
+  [912/1221] OK: Natiruts - Quero Ser Feliz Também - Ao Vivo
+  [913/1221] OK: Modjo - Lady (Hear Me Tonight)
+  [914/1221] OK: Natiruts - Naticongo - Ao Vivo
+  [915/1221] OK: Natiruts - Leve Com Você - Ao Vivo
+  [916/1221] OK: The Calling - Wherever You Will Go
+  [917/1221] OK: Justin Timberlake;Timbaland - SexyBack (feat. Timbaland)
+  [918/1221] OK: Linkin Park - In the End
+  [919/1221] OK: Erika - I Don't Know - Radio Mix
+  [920/1221] OK: Lifehouse - You And Me
+  [921/1221] OK: Limp Bizkit - Behind Blue Eyes
+  [922/1221] OK: Oasis - Wonderwall - Remastered
+  [923/1221] OK: Kid Abelha - Lágrimas E Chuva - Ao Vivo
+  [924/1221] OK: Creed - Don't Stop Dancing
+  [925/1221] OK: Marcelo D2;Thaíde - (Claudio) Eu Tive Um Sonho - Live
+  [926/1221] OK: Lady Gaga - Bad Romance
+  [927/1221] OK: James Blunt - You're Beautiful
+  [928/1221] OK: Akcent - That's my name - radio edit
+  [929/1221] OK: Roberta Campos;Nando Reis - De Janeiro a Janeiro
+  [930/1221] OK: Green Day - Good Riddance (Time of Your Life)
+  [931/1221] OK: Oasis - Stand by Me
+  [932/1221] OK: Claudinho & Buchecha - Quero Te Encontrar
+  [933/1221] OK: Nirvana - Smells Like Teen Spirit
+  [934/1221] OK: Ivete Sangalo - Eva / Alô Paixão / Beleza Rara - Ao Vivo
+  [935/1221] OK: Eddie Murphy - I'm A Believer (Reprise) - Soundtrack Version
+  [936/1221] OK: Seu Cuca - Já Que Você Não Me Quer Mais
+  [937/1221] OK: Major Lazer;Ellie Goulding;Tarrus Riley - Powerful (feat. Ellie Goulding & Tarrus Riley)
+  [938/1221] OK: Rick & Rangel;Gusttavo Lima - Será Que Cê Deixa
+  [939/1221] OK: AC/DC - Back In Black
+  [940/1221] OK: WALK THE MOON - Shut Up and Dance
+  [941/1221] OK: The Cranberries - Zombie
+  [942/1221] OK: The Ides Of March - Vehicle
+  [943/1221] OK: Túlio Dek;Di Ferrero - Tudo Passa
+  [944/1221] OK: Cogumelo Plutão - Esperando na Janela
+  [945/1221] OK: Rael - Ela Me Faz
+  [946/1221] OK: Britney Spears - Criminal
+  [947/1221] OK: The Chainsmokers;Halsey - Closer
+  [948/1221] OK: Jota Quest;Wilson Sideral - Blecaute (feat. Wilson Sideral) - Acústico
+  [949/1221] OK: Natiruts - Dois Planetas
+  [950/1221] OK: D.A.N.Z.L. - Pump it up
+  [951/1221] OK: Nickelback - How You Remind Me
+  [952/1221] OK: Tihuana - Renata
+  [953/1221] OK: Onze:20 - Sem Medo de Amar
+  [954/1221] OK: Pearl Jam - Black
+  [955/1221] OK: DJ Shadow;Mos Def - Six Days - Remix
+  [956/1221] OK: Imagine Dragons - Next To Me
+  [957/1221] OK: Melim - Meu Abrigo
+  [958/1221] OK: Natiruts - Groove Bom
+  [959/1221] OK: Twenty One Pilots - Ride
+  [960/1221] OK: Baha Men - You All Dat
+  [961/1221] OK: The Pussycat Dolls;Busta Rhymes - Don't Cha
+  [962/1221] OK: MAGIC! - No Way No
+  [963/1221] OK: Ana Carolina;Seu Jorge - É Isso Aí (The Blower'S Daughter) - Ao Vivo
+  [964/1221] OK: Pitty;Tassia Reis;Emmily Barreto - Contramão
+  [965/1221] OK: Tulipa Ruiz - Êfemera
+  [966/1221] OK: Chiclete Com Banana - 100% Você - Ao Vivo
+  [967/1221] OK: Madonna;Justin Timberlake;Timbaland - 4 Minutes (feat. Justin Timberlake & Timbaland)
+  [968/1221] OK: Kardinal Offishall;Akon - Dangerous
+  [969/1221] OK: The Chainsmokers;Daya - Don't Let Me Down
+  [970/1221] OK: Calvin Harris;Jessie Reyez;Funk Wav - Hard to Love (feat. Jessie Reyez)
+  [971/1221] OK: Pitty - Dê um Rolê
+  [972/1221] OK: Amy Winehouse - Back To Black
+  [973/1221] OK: Atitude 67 - Cerveja De Garrafa (Fumaça Que Eu Faço) - Ao Vivo
+  [974/1221] OK: Emicida;Rael - Oásis (feat. Rael) - Ao Vivo
+  [975/1221] OK: Swedish House Mafia;John Martin - Don't You Worry Child - Radio Edit
+  [976/1221] OK: Silva;Anitta - Fica Tudo Bem
+  [977/1221] OK: Mapei - Don't Wait
+  [978/1221] OK: Agridoce - Dançando
+  [979/1221] OK: Inimigos Da HP - Tipo Fiona - Ao Vivo
+  [980/1221] OK: Bob Marley & The Wailers;LVNDSCAPE;Bolier - Is This Love - Remix
+  [981/1221] OK: System Of A Down - Chop Suey!
+  [982/1221] OK: Dubeat - Garota da Vitrine
+  [983/1221] OK: Tulipa Ruiz;Zé Pi - Só Sei Dançar Com Você
+  [984/1221] OK: Jack Johnson - Sitting, Waiting, Wishing
+  [985/1221] OK: Justin Timberlake;Chris Stapleton - Say Something (feat. Chris Stapleton)
+  [986/1221] OK: Jorge & Mateus - Propaganda - Ao Vivo
+  [987/1221] OK: Seu Jorge - Alma De Guerreiro
+  [988/1221] OK: Daft Punk;Pharrell Williams;Nile Rodgers - Get Lucky (feat. Pharrell Williams and Nile Rodgers)
+  [989/1221] OK: MAGIC! - Rude - Acoustic Version
+  [990/1221] OK: Portugal. The Man - Live in the Moment
+  [991/1221] OK: Green Day - Wake Me up When September Ends
+  [992/1221] OK: Pitty - Serpente
+  [993/1221] OK: Coldplay;Seeb - Hymn for the Weekend - Seeb Remix
+  [994/1221] OK: Charlie Brown Jr. - Dias De Luta, Dias De Gloria
+  [995/1221] OK: Rael - Envolvidão
+  [996/1221] OK: Seu Jorge - Amiga Da Minha Mulher
+  [997/1221] OK: Simple Plan - Perfect
+  [998/1221] OK: Rudimental;Jess Glynne;Macklemore;Dan Caplen - These Days (feat. Jess Glynne, Macklemore & Dan Caplen)
+  [999/1221] OK: Queens of the Stone Age - In The Fade/Feel Good Hit Of The Summer (Reprise)
+  [1000/1221] OK: Biquini Cavadão - Vou Te Levar Comigo - Ao Vivo
+  [1001/1221] OK: Wesley Safadão;Anitta - Romance Com Safadeza
+  [1002/1221] OK: Seu Jorge - Mina Do Condomínio - Live
+  [1003/1221] OK: Onze:20 - Meu Lugar
+  [1004/1221] OK: The Rolling Stones - Sympathy For The Devil - Live At Beacon Theatre, New York / 2006
+  [1005/1221] OK: Matheus & Kauan;Anitta - Ao Vivo E A Cores
+  [1006/1221] OK: Lukas Graham - 7 Years
+  [1007/1221] OK: The Black Keys - Howlin' For You
+  [1008/1221] OK: Saulo - Raiz de Todo Bem - Ao Vivo
+  [1009/1221] OK: Cidade Negra;Lulu Santos - Sábado a Noite (feat. Lulu Santos)
+  [1010/1221] OK: One Direction - Story of My Life
+  [1011/1221] OK: Nicki Minaj - Starships
+  [1012/1221] OK: Jason Mraz - 93 Million Miles
+  [1013/1221] OK: Simple Plan - Welcome to My Life
+  [1014/1221] OK: Avicii;Sandro Cavazza - Without You (feat. Sandro Cavazza)
+  [1015/1221] OK: Lost Frequencies - Are You With Me - Radio Edit
+  [1016/1221] OK: Rael - Aurora Boreal - Ao Vivo
+  [1017/1221] OK: El Profesor;HUGEL - Bella ciao - HUGEL Remix
+  [1018/1221] OK: George Ezra - Budapest
+  [1019/1221] OK: Florence + The Machine - Dog Days Are Over
+  [1020/1221] OK: Don Omar - Conteo
+  [1021/1221] OK: Tribalistas;Bruno Martini - Velha Infância - Bruno Martini Remix
+  [1022/1221] OK: Alex Gaudino;Nari;Pope - Together (feat. Pope)
+  [1023/1221] OK: Lorde - Royals
+  [1024/1221] OK: Pitbull;Pharrell Williams - Blanco
+  [1025/1221] OK: Ariana Grande - Focus
+  [1026/1221] OK: AC/DC - Highway to Hell
+  [1027/1221] OK: Joan Osborne - One Of Us - Short Version
+  [1028/1221] OK: Twenty One Pilots - Stressed Out
+  [1029/1221] OK: Ed Sheeran - Sing
+  [1030/1221] OK: Rael - Rouxinol
+  [1031/1221] OK: MAGIC! - Red Dress
+  [1032/1221] OK: 2DE1 - Injeção - Ao Vivo
+  [1033/1221] OK: Falamansa - Amigo Velho
+  [1034/1221] OK: Seu Jorge - Carolina
+  [1035/1221] OK: Jason Mraz;Colbie Caillat - Lucky
+  [1036/1221] OK: Maria Gadú - Shimbalaiê
+  [1037/1221] OK: The Chainsmokers;Coldplay - Something Just Like This
+  [1038/1221] OK: Nando Reis - Sou Dela
+  [1039/1221] OK: Queens of the Stone Age - No One Knows
+  [1040/1221] OK: Pearl Jam - Alive
+  [1041/1221] OK: Biquini Cavadão - Dani
+  [1042/1221] OK: MC Kekel;MC Rita - Amor de Verdade
+  [1043/1221] OK: Coldplay - Magic
+  [1044/1221] OK: Tulipa Ruiz - É
+  [1045/1221] OK: CeeLo Green - Fuck You
+  [1046/1221] OK: Coldplay - A Sky Full of Stars
+  [1047/1221] OK: Zeca Baleiro - Telegrama
+  [1048/1221] OK: Jack Johnson - Escape (The Pina Colada Song)
+  [1049/1221] OK: Inimigos Da HP - Toca Um Samba Aí - Ao Vivo
+  [1050/1221] OK: ANAVITÓRIA;Matheus & Kauan - Fica
+  [1051/1221] OK: Keane - Somewhere Only We Know
+  [1052/1221] OK: Don Omar - How We Roll
+  [1053/1221] OK: Zeca Baleiro - Price Tag - Studio Version
+  [1054/1221] OK: Ivete Sangalo - Não Quero Dinheiro (Só Quero Amar) - Ao Vivo
+  [1055/1221] OK: Teriyaki Boyz - Tokyo Drift (Fast & Furious) - From "The Fast And The Furious: Tokyo Drift" Soundtrack
+  [1056/1221] OK: Coldplay - Adventure of a Lifetime
+  [1057/1221] OK: Luan Santana;Ivete Sangalo - Química do Amor - Ao Vivo
+  [1058/1221] OK: Baha Men - Bumpa
+  [1059/1221] OK: Franz Ferdinand - Take Me Out
+  [1060/1221] OK: Ana Carolina - Quem de nós Dois (La Mia Storia Tra Le Dita)
+  [1061/1221] OK: One Direction - One Way or Another (Teenage Kicks)
+  [1062/1221] OK: Live - Pain Lies On The Riverside - New Edit
+  [1063/1221] OK: Ivo Mozart - Quer um Beijo Meu?
+  [1064/1221] OK: Lenny Kravitz - Again
+  [1065/1221] OK: Rupert Holmes - Escape (The Pina Colada Song)
+  [1066/1221] OK: Chimarruts - Meu Erro
+  [1067/1221] OK: Ivete Sangalo;Saulo - Não Precisa Mudar - Ao Vivo
+  [1068/1221] OK: AC/DC - You Shook Me All Night Long
+  [1069/1221] OK: One Direction - Drag Me Down
+  [1070/1221] OK: John Newman - Love Me Again
+  [1071/1221] OK: Avicii - Levels - Radio Edit
+  [1072/1221] OK: Pato Fu - Ando Meio Desligado
+  [1073/1221] OK: Green Day - Holiday / Boulevard of Broken Dreams
+  [1074/1221] OK: Demi Lovato - La La Land
+  [1075/1221] OK: Lenny Kravitz - Low - Edit
+  [1076/1221] OK: Oh The Larceny - Check It Out
+  [1077/1221] OK: Lulu Santos - Apenas Mais uma de Amor
+  [1078/1221] OK: The Killers - Somebody Told Me
+  [1079/1221] OK: Rihanna - Man Down
+  [1080/1221] OK: Lenny Kravitz - Stillness Of Heart
+  [1081/1221] OK: Chimarruts - Do Lado de Cá
+  [1082/1221] OK: Enya - Orinoco Flow
+  [1083/1221] OK: AC/DC - Thunderstruck
+  [1084/1221] OK: Lenny Kravitz - Fly Away
+  [1085/1221] OK: Pitty - Se Você Pensa - Ao Vivo
+  [1086/1221] OK: The Offspring - Come Out and Play
+  [1087/1221] OK: Pearl Jam - Last Kiss
+  [1088/1221] OK: Butterfly Boucher;David Bowie - Changes
+  [1089/1221] OK: Bruno & Marrone - Vai Dar Namoro
+  [1090/1221] OK: Chimarruts - Saber Voar - Ao Vivo
+  [1091/1221] OK: Peter Bjorn and John - Young Folks
+  [1092/1221] OK: Ja Rule;Vita;O1 - Furious
+  [1093/1221] OK: Fernando & Sorocaba - Vendaval/Bala De Prata
+  [1094/1221] OK: Supercombo - Piloto Automático
+  [1095/1221] OK: Sandra Sá - Olhos Coloridos - Ao Vivo
+  [1096/1221] OK: Kygo;Conrad Sewell - Firestone
+  [1097/1221] OK: AC/DC - Shoot to Thrill - Live at River Plate Stadium, Buenos Aires, Argentina - December 2009
+  [1098/1221] OK: Onze:20 - Te Roubar pra Mim
+  [1099/1221] OK: Vanessa Da Mata - Segue o Som
+  [1100/1221] OK: Calvin Harris;Alesso;Hurts - Under Control (feat. Hurts)
+  [1101/1221] OK: Wiz Khalifa;Charlie Puth - See You Again (feat. Charlie Puth)
+  [1102/1221] OK: Maroon 5 - Makes Me Wonder
+  [1103/1221] OK: Natiruts;Armandinho;duda;Edu Ribeiro;Marcelo Mira;Marceleza;Tati;Sander;Zeider;Edson Gomes - Não Chore Mais (No Woman No Cry) (feat. Armandinho, Duda, Edu Ribeiro, Marcelo Mira, Marceleza, Tati, Sander, Zeider, Edson Gomes, Sine Calmon, Ponto de Equilíbrio, Saulo, Toni Garrido, Ivete Sangalo & Giberto Gil) - Natiruts Reggae Brasil - Ao Vivo        
+  [1104/1221] OK: Jack Johnson - Upside Down
+  [1105/1221] OK: Henrique & Juliano - Mais Amor e Menos Drama - Ao Vivo
+  [1106/1221] OK: Pearl Jam - Jeremy
+  [1107/1221] OK: Mr. Probz - Nothing Really Matters - Afrojack Remix
+  [1108/1221] OK: TIAGO IORC - What a Wonderful World
+  [1109/1221] OK: Green Day - American Idiot
+  [1110/1221] OK: Wesley Safadão - Ar-Condicionado No 15 - Ao Vivo
+  [1111/1221] OK: NX Zero - Meu Bem
+  [1112/1221] OK: David Guetta;Sam Martin - Lovers on the Sun (feat. Sam Martin)
+  [1113/1221] OK: fun. - Some Nights
+  [1114/1221] OK: Pearl Jam - Even Flow
+  [1115/1221] OK: Ludacris - Act A Fool
+  [1116/1221] OK: Inimigos Da HP - Mudei por Você - Ao Vivo
+  [1117/1221] OK: Regina Spektor - You've Got Time
+  [1118/1221] OK: Lady Gaga - You And I
+  [1119/1221] OK: Melim - Ouvi Dizer
+  [1120/1221] OK: Queens of the Stone Age - In My Head
+  [1121/1221] OK: Onze:20 - Querendo Te Encontrar
+  [1122/1221] OK: Sambô - Sunday Bloody Sunday - Ao Vivo
+  [1123/1221] OK: Sambô - This Love (Ao Vivo)
+  [1124/1221] OK: Sambô - Mal Acostumada - Ao Vivo
+  [1125/1221] OK: Grupo Revelação - Tá Escrito
+  [1126/1221] OK: Sambô - José - Ao Vivo
+  [1127/1221] OK: Sambô - Zóio De Lula - Ao Vivo
+  [1128/1221] OK: Sambô - Can't Buy Me Love - Ao Vivo
+  [1129/1221] OK: Inimigos Da HP - Não Precisa Mudar - Ao Vivo
+  [1130/1221] OK: Oba Oba Samba House - I Love You Baby / Doidinha na Balada - Ao Vivo
+  [1131/1221] OK: Sambô - Girl On Fire
+  [1132/1221] OK: Sambô - Trem das Onze - Ao Vivo
+  [1133/1221] OK: Sambô - Suddenly I See - Ao Vivo
+  [1134/1221] OK: Sambô - Você Abusou - Ao Vivo
+  [1135/1221] OK: Oba Oba Samba House - Fly Away - Ao Vivo
+  [1136/1221] OK: Sambô - Hotel California - Ao Vivo
+  [1137/1221] OK: Sambô - Come Together
+  [1138/1221] OK: Sambô - Quero Ser Feliz Também - Ao Vivo
+  [1139/1221] OK: Sambô;Luciana Mello - Não Deixe o Samba Morrer
+  [1140/1221] OK: Sambô - Smells Like Teen Spirit - Ao Vivo
+  [1141/1221] OK: Oba Oba Samba House - Hey Ragga / Natiruts Reggae Power - Ao Vivo
+  [1142/1221] OK: Sambô;Wilson Simoninha - País Tropical - Ao Vivo
+  [1143/1221] OK: Sambô - Não Vá Embora (Ao Vivo)
+  [1144/1221] OK: Sambô - I Feel Good (I Got You)
+  [1145/1221] OK: Oba Oba Samba House - The Times / Times like these / Primeiros Erros (Chove) - Ao Vivo
+  [1146/1221] OK: Sambô - Tem Que Valer - Ao Vivo
+  [1147/1221] OK: Oba Oba Samba House - Use Somebody / Otherside - Ao Vivo
+  [1148/1221] OK: Sambô - Gostava Tanto de Você - Ao Vivo
+  [1149/1221] OK: Sambô - This Love - Ao Vivo
+  [1150/1221] OK: Sambô - Satisfaction (I Can't Get No)
+  [1151/1221] OK: Sambô - Eu Só Quero um Xodó - Ao Vivo
+  [1152/1221] OK: Sambô - Dia De Sol - Ao Vivo
+  [1153/1221] OK: Sambô - Wake Me Up
+  [1154/1221] OK: Sambô - Rock And Roll
+  [1155/1221] OK: Sambô - Don't Let Me Down
+  [1156/1221] OK: Oba Oba Samba House - Waves of feeling / Pescador de Ilusões - Ao Vivo
+  [1157/1221] OK: Sambô - Não Precisa Mudar - Ao Vivo
+  [1158/1221] OK: Black Eyed Peas - Fly Away
+  [1159/1221] OK: Black Eyed Peas - Don't Lie
+  [1160/1221] OK: Black Eyed Peas - Meet Me Halfway
+  [1161/1221] OK: Black Eyed Peas - Hey Mama
+  [1162/1221] OK: Black Eyed Peas - Boom Boom Pow
+  [1163/1221] OK: Black Eyed Peas - Rock That Body
+  [1164/1221] OK: Black Eyed Peas - I Gotta Feeling
+  [1165/1221] OK: Black Eyed Peas - Just Can’t Get Enough
+  [1166/1221] OK: Black Eyed Peas - Pump It
+  [1167/1221] OK: Black Eyed Peas - My Humps
+  [1168/1221] OK: Black Eyed Peas - The Time (Dirty Bit)
+  [1169/1221] OK: Black Eyed Peas - Don’t Stop The Party
+  [1170/1221] OK: Black Eyed Peas - Imma Be
+  [1171/1221] OK: Black Eyed Peas - Where Is The Love?
+  [1172/1221] OK: Sia - Cheap Thrills
+  [1173/1221] OK: USHER;Lil Jon;Ludacris - Yeah! (feat. Lil Jon & Ludacris)
+  [1174/1221] OK: Ed Sheeran - Galway Girl
+  [1175/1221] OK: Queen - Don't Stop Me Now - Remastered 2011
+  [1176/1221] OK: 50 Cent - In Da Club
+  [1177/1221] OK: a-ha - Take on Me
+  [1178/1221] OK: blink-182 - All The Small Things
+  [1179/1221] OK: Justin Timberlake;Anna Kendrick;Earth, Wind & Fire - September - from DreamWorks Animation's "TROLLS"
+  [1180/1221] OK: Daddy Yankee - Gasolina
+  [1181/1221] OK: Shakira - Whenever, Wherever
+  [1182/1221] OK: felix jaehn;Jasmine Thompson - Ain't Nobody (Loves Me Better)
+  [1183/1221] OK: Skank - Vamos Fugir
+  [1184/1221] OK: Santana;Rob Thomas - Smooth (feat. Rob Thomas)
+  [1185/1221] OK: Alok;Bruno Martini;Zeeba - Never Let Me Go
+  [1186/1221] OK: Counting Crows - Mr. Jones
+  [1187/1221] OK: Gwen Stefani;Eve - Rich Girl
+  [1188/1221] OK: Nelly Furtado;Timbaland - Promiscuous
+  [1189/1221] OK: Taylor Swift - Shake It Off
+  [1190/1221] OK: Black Eyed Peas - Let's Get It Started
+  [1191/1221] OK: The Wanted - Glad You Came
+  [1192/1221] OK: Shakira;El Cata - Rabiosa (feat. El Cata)
+  [1193/1221] OK: Maroon 5;Christina Aguilera - Moves Like Jagger - Studio Recording From "The Voice" Performance
+  [1194/1221] OK: DNCE - Cake By The Ocean
+  [1195/1221] OK: Rizzle Kicks - Mama Do The Hump
+  [1196/1221] OK: CAKE - Never There
+  [1197/1221] OK: Kelly Clarkson - Stronger (What Doesn't Kill You)
+  [1198/1221] OK: Blur - Song 2 - 2012 Remaster
+  [1199/1221] OK: Rihanna - Don't Stop The Music
+  [1200/1221] OK: Smash Mouth - I'm A Believer
+  [1201/1221] OK: Bastille - Pompeii
+  [1202/1221] OK: Rihanna - Where Have You Been
+  [1203/1221] OK: Train - Hey, Soul Sister
+  [1204/1221] OK: Smash Mouth - Walkin' On The Sun
+  [1205/1221] OK: Skank - Vou Deixar
+  [1206/1221] OK: Yolanda Be Cool;DCup - We No Speak Americano (JT Radio Edit)
+  [1207/1221] OK: Imagine Dragons - Believer
+  [1208/1221] OK: Don Lore V - Danza Kuduro - Original Mix
+  [1209/1221] OK: Rihanna - S&M
+  [1210/1221] OK: Ne-Yo - Closer
+  [1211/1221] OK: Demi Lovato - Sorry Not Sorry
+  [1212/1221] OK: OneRepublic - Counting Stars
+  [1213/1221] OK: Outkast - Hey Ya!
+  [1214/1221] OK: Bag Raiders - Shooting Stars
+  [1215/1221] OK: Shakira;Maluma - Chantaje (feat. Maluma)
+  [1216/1221] OK: Enrique Iglesias;Sean Paul;Matt Terry - SUBEME LA RADIO REMIX
+  [1217/1221] OK: Michael Jackson;Justin Timberlake - Love Never Felt So Good
+  [1218/1221] OK: MC Hammer - U Can't Touch This
+  [1219/1221] OK: The Parlor Vinyls - Phonograph Blues
+  [1220/1221] OK: Diogo Nogueira - Pé Na Areia - Ao Vivo
+  [1221/1221] OK: Adele - Water Under the Bridge
+Playlist criada (PLX0-n_8HCf5s). Adicionando 1146 faixas em lotes de 50...
+  Lote adicionado: 1–50
+  Lote adicionado: 51–100
+  Lote adicionado: 101–150
+  Lote adicionado: 151–200
+  Lote adicionado: 201–250
+  Lote adicionado: 251–300
+  Lote adicionado: 301–350
+  Lote adicionado: 351–400
+  Lote adicionado: 401–450
+  Lote adicionado: 451–500
+  Lote adicionado: 501–550
+  Lote adicionado: 551–600
+  Lote adicionado: 601–650
+  Lote adicionado: 651–700
+  Lote adicionado: 701–750
+  Lote adicionado: 751–800
+  Lote adicionado: 801–850
+  Lote adicionado: 851–900
+  Lote adicionado: 901–950
+  Lote adicionado: 951–1000
+  Lote adicionado: 1001–1050
+  Lote adicionado: 1051–1100
+  Lote adicionado: 1101–1146
+
+Concluído! 0 música(s) não encontrada(s).
+Log salvo em 'nao_encontradas.txt'.

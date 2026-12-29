@@ -1,0 +1,22 @@
+{
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "accept-language": "en-GB,en;q=0.9",
+    "alt-used": "music.youtube.com",
+    "authorization": "SAPISIDHASH 1798505366_188957ee646d096ad3eeee6312c6f2c6911fa1bb_u SAPISID1PHASH 1798505366_188957ee646d096ad3eeee6312c6f2c6911fa1bb_u SAPISID3PHASH 1798505366_188957ee646d096ad3eeee6312c6f2c6911fa1bb_u",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "cookie": "__Secure-YNID=CuwBCAUSngEBrdpOCSgmBYzdvSo9Y-3UX7xBZ5BaKDM9hSWSeJR077HBALrmr_BAVOL2K3syOsLbepMHAJ-WZ44y_yGliWxqtW7NTkQnUszrZ6cht4VX_XAUDMvx7EDi2mcwGePwnQ98YfH5SaltEm0_2nbdMYyprgeZ9zQUfQkXdOwwYZV0ZxdS6C5LjauGnyVw6d6HhGTnwZQY8l0aHu_GAaDCKygFMkUBzx8w6mD6J1GeDIzlbEQ7TiJZVxHvqIAq_d8MP4r4-acTs3sldYGYP0k148nmTC1GPw-qw5ulyjHjNUVVDSc87pLI5Ao; __Secure-ROLLOUT_TOKEN=CLSN453sxubJCRCD9eOyuNyWAxio0NS7__aYAw%3D%3D; VISITOR_INFO1_LIVE=gvQPZqNmiFw; VISITOR_PRIVACY_METADATA=CgJCUhIEGgAgFQ%3D%3D; PREF=f6=40000080&tz=America.Sao_Paulo&f4=4000000&f7=100&repeat=NONE; __Secure-1PSIDTS=sidts-CjQBHe78gemcCRbyQvewlM-v3xjIcXFg7jyjIKRucETZIkhy5pnl1UGlDI05le1TzouerAHvEAA; __Secure-3PSIDTS=sidts-CjQBHe78gemcCRbyQvewlM-v3xjIcXFg7jyjIKRucETZIkhy5pnl1UGlDI05le1TzouerAHvEAA; HSID=AAGv-X5SX1xPrAcu4; SSID=AdtMDZEFekBu_ktHK; APISID=4ewDMfgzJdmCn9pB/AMXBSDikLVd-gE7YC; SAPISID=AAvER6LEmsoA54uD/AwY_FL3mtdahEl4vp; __Secure-1PAPISID=AAvER6LEmsoA54uD/AwY_FL3mtdahEl4vp; __Secure-3PAPISID=AAvER6LEmsoA54uD/AwY_FL3mtdahEl4vp; SID=g.a000GQnNzzwsPJr8n8AapfL_-bJ31FkpjV9SAoCZ8DDhxDx-qmJ3au9x6edVfXrKkAnuMaWVxAACgYKASESARUSFQHGX2MiG-qKLBgR5xnBdIEDwq3gcxoVAUF8yKrzNrLZbI05uen_nK-RUGmV0076; __Secure-1PSID=g.a000GQnNzzwsPJr8n8AapfL_-bJ31FkpjV9SAoCZ8DDhxDx-qmJ3VANrQUGkoz42odZ97cIzFAACgYKAdsSARUSFQHGX2MiVJLX2YfP-2d57RCKRqhe8hoVAUF8yKrpHAuUat49Xjzqs7eF8Qnk0076; __Secure-3PSID=g.a000GQnNzzwsPJr8n8AapfL_-bJ31FkpjV9SAoCZ8DDhxDx-qmJ3jQ9cD4TZvQ3pDoHLMeuL5QACgYKATESARUSFQHGX2MidY-QNN6HFreIDVtw6iAH4RoVAUF8yKpJBIZ-wfNE5AIQ5lmUyL8U0076; LOGIN_INFO=AFmmF2swRAIgTAfnXeVQKObhPtScrQNqF_PgT9hyF5Mp6pKhRyrcdSICIAwG8mGxGnPlVkEpPtifPxzYOs5-lEd7JBKasAZK9KY_:QUQ3MjNmeUkxOXFHeW15X3B0TXFKY1dNU1N3TUljOTlheUIzMmdjMzV1UGRTWXVNQWpmYVVvWk4ySk1MdUdFODN3ek00UzFzX1FxZm85TFJNLWxJZmV0Y2xzZGVBSWdEWTRfN3ptMXRtMVgxdERicm1rT1JucmdJYlpIeHl0NThud1lhTE9vMGI0dkhHODFiRXN3ck5oN002WW9PVHZOYlB3; SIDCC=APD_SKHBWbtlNFBWFMbRf1q2QBEpPDRwo9nybpjGFhCwZG1NHcz_YkjU2P3XL1NjwT-hE1QsQSE; __Secure-1PSIDCC=APD_SKFlhH46FMY-qMauqzy_BiInePfoWdfq1oqF9BMwtfS6vVOKRpJ7nizBY4cWWxCd9bseSw; __Secure-3PSIDCC=APD_SKEP9QTdjTXZr8SPBB-FjcipISHhhTbtP7snYVQheHQLAUj5u9MUFmcaiIxqypUNEIGH98Y; __Secure-BUCKET=CJcD; YSC=MMvJTB0-QbQ; _gcl_au=1.1.2003564104.1798499089.2076412204.1798501739.1798501739; _ga_VCGEPY40VB=GS2.1.s1798501738$o1$g0$t1798501739$j59$l0$h0; _ga=GA1.1.93535776.1798501739",
+    "origin": "https://music.youtube.com",
+    "priority": "u=0",
+    "referer": "https://music.youtube.com/library",
+    "te": "trailers",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:88.0) Gecko/20100101 Firefox/88.0",
+    "x-goog-authuser": "0",
+    "x-goog-visitor-id": "CgtndlFQWnFObWlGdyjp6svZBjIKCgJCUhIEGgAgFWLCAgq_AkN1d0JDQVVTbmdFQnJkcE9DU2dtQll6ZHZTbzlZLTNVWDd4Qlo1QmFLRE05aFNXU2VKUjA3N0hCQUxybXJfQkFWT0wySzNzeU9zTGJlcE1IQUotV1o0NHlfeUdsaVd4cXRXN05Ua1FuVXN6clo2Y2h0NFZYX1hBVURNdng3RURpMm1jd0dlUHduUTk4WWZINVNhbHRFbTBfMm5iZE1ZeXByZ2VaOXpRVWZRa1hkT3d3WVpWMFp4ZFM2QzVMamF1R255Vnc2ZDZIaEdUbndaUVk4bDBhSHVfR0FhRENLeWdGTWtVQnp4OHc2bUQ2SjFHZURJemxiRVE3VGlKWlZ4SHZxSUFxX2Q4TVA0cjQtYWNUczNzbGRZR1lQMGsxNDhubVRDMUdQdy1xdzV1bHlqSGpOVVZWRFNjODdwTEk1QW8%3D",
+    "x-origin": "https://music.youtube.com",
+    "x-youtube-bootstrap-logged-in": "true",
+    "x-youtube-client-name": "67",
+    "x-youtube-client-version": "1.20261213.16.00"
+}
